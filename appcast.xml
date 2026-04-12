@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Alt Desktop Updates</title>
+        <link>https://last.net/alt/appcast.xml</link>
+        <description>Updates for Alt Desktop</description>
+        <language>en</language>
+        <item>
+            <title>Alt Desktop v1.1.1</title>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/LastCorp/last-ai/releases/download/desktop%2Fv1.1.1/Alt-1.1.1-mac.zip"
+                length="6920975"
+                type="application/octet-stream"
+                sparkle:edSignature="8OiN83w7DPtOTY5axg+6BUu9keD8d3mV3hclpoG4uSEF9TzhtcVy7vFrQb9HPfi3rymIRmmNxd+WRqZJ3RZ2BQ=="
+            />
+        </item>
+    </channel>
+</rss>
