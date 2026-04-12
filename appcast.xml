@@ -11,10 +11,10 @@
             <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/LastCorp/last-ai/releases/download/desktop%2Fv1.1.1/Alt-1.1.1-mac.zip"
-                length="6920975"
+                url="https://github.com/LastCorp/alt-desktop/releases/download/v1.1.1/Alt-1.1.1-mac.zip"
+                length="6920995"
                 type="application/octet-stream"
-                sparkle:edSignature="8OiN83w7DPtOTY5axg+6BUu9keD8d3mV3hclpoG4uSEF9TzhtcVy7vFrQb9HPfi3rymIRmmNxd+WRqZJ3RZ2BQ=="
+                sparkle:edSignature="um1jyDPQaJGPQNlcembcoVpDcnQWx8MH430/ghK4cEuuuPsDMte34JjjyFj9Fl1Fy2fzhyD/zFcHp+BDpu4/DA=="
             />
         </item>
     </channel>
